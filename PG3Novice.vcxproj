@@ -161,8 +161,9 @@ xcopy C:\KamataEngine\DirectXGame\Resources "$(OutDirFullPath)NoviceResources" /
   <ItemGroup>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Src\Cursor.cpp" />
     <ClCompile Include="Src\InputHandler.cpp" />
-    <ClCompile Include="Src\Player.cpp" />
+    <ClCompile Include="Src\Item.cpp" />
     <ClCompile Include="Src\Scene.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -194,8 +195,10 @@ xcopy C:\KamataEngine\DirectXGame\Resources "$(OutDirFullPath)NoviceResources" /
     <ClInclude Include="C:\KamataEngine\DirectXGame\scene\GameScene.h" />
     <ClInclude Include="C:\KamataEngine\Adapter\Novice.h" />
     <ClInclude Include="Src\Command.h" />
+    <ClInclude Include="Src\CommandID.h" />
+    <ClInclude Include="Src\Cursor.h" />
     <ClInclude Include="Src\InputHandler.h" />
-    <ClInclude Include="Src\Player.h" />
+    <ClInclude Include="Src\Item.h" />
     <ClInclude Include="Src\Scene.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

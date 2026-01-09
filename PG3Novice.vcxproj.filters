@@ -20,6 +20,10 @@
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
       <Filter>KamataEngine\Adapter</Filter>
     </ClCompile>
+    <ClCompile Include="Src\Scene.cpp" />
+    <ClCompile Include="Src\Cursor.cpp" />
+    <ClCompile Include="Src\InputHandler.cpp" />
+    <ClCompile Include="Src\Item.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="C:\KamataEngine\DirectXGame\audio\Audio.h">
@@ -103,5 +107,11 @@
     <ClInclude Include="C:\KamataEngine\DirectXGame\2d\ImGuiManager.h">
       <Filter>KamataEngine\Include</Filter>
     </ClInclude>
+    <ClInclude Include="Src\Command.h" />
+    <ClInclude Include="Src\InputHandler.h" />
+    <ClInclude Include="Src\Scene.h" />
+    <ClInclude Include="Src\Cursor.h" />
+    <ClInclude Include="Src\Item.h" />
+    <ClInclude Include="Src\CommandID.h" />
   </ItemGroup>
 </Project>
