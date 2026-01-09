@@ -1,6 +1,10 @@
 #include <Novice.h>
 
+#include<memory>
+
 #include<string>
+
+#include"Src/Scene.h"
 
 constexpr std::string_view kWindowTitle = "PG3";
 
@@ -13,6 +17,9 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 	// キー入力結果を受け取る箱
 	char keys[256] = {0};
 	char preKeys[256] = {0};
+
+	std::unique_ptr<PG3::Scene> scene{ new PG3::Scene{} };
+	scene->Initialize();
 
 	// ウィンドウの×ボタンが押されるまでループ
 	while (Novice::ProcessMessage() == 0) {
@@ -27,9 +34,13 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓更新処理ここから
 		///
 
+		scene->Update();
+
 		///
 		/// ↑更新処理ここまで
 		///
+
+		scene->Draw();
 
 		///
 		/// ↓描画処理ここから
